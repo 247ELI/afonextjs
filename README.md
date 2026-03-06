@@ -34,3 +34,12 @@ You can check out [the Next.js GitHub repository](https://github.com/vercel/next
 The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
 
 Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+ELiasaf Gonzalez
+
+3/6/26
+
+AFO NEXT JS
+
+all for one done with next js
+
+Joseph Duarte - code looks good i like the colors and the layout and simple and easy to understand but some buttons and games are not working 
